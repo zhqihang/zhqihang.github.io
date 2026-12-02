@@ -9,6 +9,9 @@ defaultContentLanguage = "zh"
 # 中文内容需要开启，否则 .Summary 与 .WordCount 按西文分词计算。
 hasCJKLanguage = true
 
+# 生成 robots.txt，指向 sitemap。
+enableRobotsTXT = true
+
 # 文章只用标签聚合，不使用分类（见 GLOSSARY.md）。
 [taxonomies]
     tag = "tags"
