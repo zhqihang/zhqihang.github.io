@@ -17,7 +17,7 @@ GLOSSARY.md          站点词汇表
 
 ## 本地开发
 
-需要两样东西：
+需要两样东西（版本以 `.github/workflows/deploy.yml` 为准）：
 
 - Hugo 0.171.0（[官方发布页](https://github.com/gohugoio/hugo/releases)，非 extended 版本即可）
 - Dart Sass 1.108.2（Hugo 0.171 起 SCSS 编译依赖它，独立二进制，不需要 Node）
@@ -36,12 +36,17 @@ hugo new content tech/my-note/index.md
 
 - 文章放在 `content/tech/` 或 `content/essay/` 下，用 page bundle（每篇一个目录，图片放同目录）
 - 草稿加 `draft: true`，`hugo server -D` 可预览草稿
-- URL 规则：`/tech/<slug>/`、`/essay/<slug>/`
+- URL 规则：文章 `/tech/<slug>/`、`/essay/<slug>/`；独立页面 `/<slug>/`
 
 ## 发布
 
-推送到 `main` 即触发 `.github/workflows/deploy.yml`：Hugo 构建 → GitHub Pages 发布。首次部署需要在仓库 Settings → Pages 中把 Source 设为 GitHub Actions。
+仓库必须命名为 `zhqihang.github.io` 才能占用根地址（见 `docs/adr/0002-serve-at-pages-root.md`）。推送到 `main` 即触发 `.github/workflows/deploy.yml`：Hugo 构建 → GitHub Pages 发布。首次部署需要在仓库 Settings → Pages 中把 Source 设为 GitHub Actions。
 
 ## 评论
 
-giscus，评论存在本仓库的 GitHub Discussions 里。仓库必须是公开的，且 Discussions 已开启。
+giscus，评论存在本仓库的 GitHub Discussions 里。仓库必须是公开的，且 Discussions 已开启，并在 <https://github.com/apps/giscus> 安装 giscus App。
+
+## 许可
+
+- 站点内容（文章、图片）版权归作者所有
+- `themes/hugo-theme-stack/` 是 Stack 主题，GPL-3.0，版权归 Jimmy Cai
