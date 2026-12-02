@@ -57,9 +57,9 @@ SortBy = "default"
 
     [comments.giscus]
         repo             = "zhqihang/zhqihang.github.io"
-        repoID           = ""
-        category         = "Announcements"
-        categoryID       = ""
+        repoID           = "R_kgDOWEKThA"
+        category         = "General"
+        categoryID       = "DIC_kwDOWEKThM4DMfFJ"
         mapping          = "pathname"
         lightTheme       = "light"
         darkTheme        = "dark_dimmed"
