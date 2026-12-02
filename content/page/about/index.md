@@ -6,6 +6,13 @@ comments: false
 
 我是 Kane，也可以叫我启航。一名后端工程师，日常写 Java、做后端系统，也在把精力放到 AI 应用的工程落地上，尤其是 RAG。
 
+## 技术栈
+
+- 语言：Java
+- 框架：Spring Boot
+- 存储：MySQL、Redis
+- 方向：AI 应用工程，主要是 RAG 的检索与生成链路
+
 ## 现在在做什么
 
 - 做 RAG 相关的工程实践：检索链路、评测与效果调优，项目在 [Kane-RAG](https://github.com/zhqihang/Kane-RAG)

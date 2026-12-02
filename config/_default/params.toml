@@ -9,6 +9,10 @@ favicon = "img/favicon.png"
 # 文章按发布日期倒序。
 SortBy = "default"
 
+# 作者信息：RSS 与 <meta name="author"> 使用。
+[author]
+    name = "Kane"
+
 [footer]
     since      = 2026
     customText = ""
@@ -36,10 +40,10 @@ SortBy = "default"
         enabled = false
 
 [widgets]
+    # 标签云等有文章带标签后再加回来（空标签云会渲染成一个空卡片）。
     homepage = [
         { type = "search" },
         { type = "archives", params = { limit = 5 } },
-        { type = "tag-cloud", params = { limit = 20 } },
     ]
     page = [{ type = "toc" }]
 
