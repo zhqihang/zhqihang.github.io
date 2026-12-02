@@ -1,0 +1,71 @@
+# 首页与归档页展示的板块。
+mainSections = ["tech", "essay"]
+
+# RSS 输出全文，读者不必回来点开。
+rssFullContent = true
+
+favicon = "img/favicon.png"
+
+# 文章按发布日期倒序。
+SortBy = "default"
+
+[footer]
+    since      = 2026
+    customText = ""
+
+[dateFormat]
+    # 直接用 Go 布局，避免依赖 Hugo 的日期本地化数据。
+    published   = "2006年1月2日"
+    lastUpdated = "2006年1月2日"
+
+[sidebar]
+    emoji    = "⛵"
+    subtitle = "后端工程师，写代码，也写点东西。"
+    avatar   = "img/avatar.jpg"
+
+[article]
+    headingAnchor = true
+    math          = false
+    readingTime   = true
+    toc           = true
+
+    [article.list]
+        showTags = true
+
+    [article.license]
+        enabled = false
+
+[widgets]
+    homepage = [
+        { type = "search" },
+        { type = "archives", params = { limit = 5 } },
+        { type = "tag-cloud", params = { limit = 20 } },
+    ]
+    page = [{ type = "toc" }]
+
+[opengraph.twitter]
+    site = ""
+    card = "summary_large_image"
+
+[colorScheme]
+    toggle  = true
+    default = "auto"
+
+[comments]
+    enabled  = true
+    provider = "giscus"
+
+    [comments.giscus]
+        repo             = "zhqihang/zhqihang.github.io"
+        repoID           = ""
+        category         = "Announcements"
+        categoryID       = ""
+        mapping          = "pathname"
+        lightTheme       = "light"
+        darkTheme        = "dark_dimmed"
+        reactionsEnabled = 1
+        emitMetadata     = 0
+        inputPosition    = "top"
+        lang             = "zh-CN"
+        strict           = 0
+        loading          = "lazy"

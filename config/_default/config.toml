@@ -1,0 +1,17 @@
+baseURL = "https://zhqihang.github.io/"
+title   = "启航"
+theme   = "hugo-theme-stack"
+locale  = "zh-CN"
+
+# 主题的中文文案放在 i18n/zh.toml，语言键必须是 zh，否则 T 取到空字符串。
+defaultContentLanguage = "zh"
+
+# 中文内容需要开启，否则 .Summary 与 .WordCount 按西文分词计算。
+hasCJKLanguage = true
+
+# 文章只用标签聚合，不使用分类（见 GLOSSARY.md）。
+[taxonomies]
+    tag = "tags"
+
+[pagination]
+    pagerSize = 10

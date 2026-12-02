@@ -1,0 +1,4 @@
+# 文章 URL 为 /板块/slug，不带日期。
+tech  = "/tech/:slug/"
+essay = "/essay/:slug/"
+page  = "/:slug/"

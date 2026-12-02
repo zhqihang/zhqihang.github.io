@@ -1,0 +1,8 @@
+includeNewer = true
+threshold    = 60
+toLower      = false
+
+# 只有标签参与相关文章计算（本站不使用分类）。
+indices = [
+    { name = "tags", weight = 100 },
+]
