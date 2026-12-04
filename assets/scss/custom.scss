@@ -1,1 +1,56 @@
 /* 站点自定义样式，按需添加。 */
+
+/* ---------- 右侧目录折叠 ---------- */
+
+.main-container {
+    position: relative;
+}
+
+/* 折叠按钮：桌面端（lg 以上）才出现，窄屏走文章内的目录 */
+.toc-toggle {
+    display: none;
+}
+
+@include respond(lg) {
+    .toc-toggle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: absolute;
+        top: calc(var(--main-top-padding) + 8px);
+        right: calc(var(--container-padding) + 8px);
+        z-index: 2;
+        width: 32px;
+        height: 32px;
+        padding: 0;
+        border: none;
+        border-radius: 50%;
+        background: var(--card-background-selected);
+        color: var(--card-text-color-main);
+        cursor: pointer;
+        transition: box-shadow 0.2s ease, transform 0.2s ease;
+
+        &:hover {
+            box-shadow: var(--shadow-l2);
+            transform: scale(1.05);
+        }
+
+        svg {
+            width: 20px;
+            height: 20px;
+            transition: transform 0.3s ease;
+        }
+    }
+
+    /* 收起后：目录栏消失，正文占满腾出的宽度。
+       用 :has() 限定在确实带目录的页面，避免把首页等其它页面的侧栏也隐藏掉。 */
+    html.toc-collapsed {
+        .right-sidebar:has(.widget--toc) {
+            display: none;
+        }
+
+        .toc-toggle svg {
+            transform: rotate(180deg);
+        }
+    }
+}
